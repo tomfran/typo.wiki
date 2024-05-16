@@ -1,5 +1,3 @@
-# Installation and Setup
-
 [Home](https://github.com/tomfran/typo/wiki) | [Features](https://github.com/tomfran/typo/wiki/Features)
 
 ---
