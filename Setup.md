@@ -52,6 +52,8 @@ Finally, you can manually download a [release](https://github.com/tomfran/typo/r
 
 Use those to get started with the theme. You can find a complete overview of the available features [here](https://github.com/tomfran/typo/wiki/Features).
 
+[Here](https://github.com/tomfran/blog/) you can find a repo using this theme.
+
 ### 2.1 Site Config
 
 Here is a sample `hugo.toml` config to get started with the theme.
@@ -148,6 +150,7 @@ autonumber: true
 math: true
 tags: ["database", "java"]
 showTags: false
+hideBackToTop: false
 ---
 ```
 

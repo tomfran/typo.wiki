@@ -22,6 +22,7 @@
   - [5.3 Math Rendering](#53-math-rendering)
   - [5.4 Tags](#54-tags)
   - [5.5 Display Read Time](#55-display-read-time)
+  - [5.6 Hide Back to Top](#56-hide-back-to-top)
 - [6 Other Parameters](#6-other-parameters)
   - [6.1 Breadcrumbs](#61-breadcrumbs)
   - [6.2 Comments](#62-comments)
@@ -188,6 +189,14 @@ Choose to display reading time.
 
 ```md
 readTime: true
+```
+
+### 5.6 Hide Back to Top
+
+Choose to display back to top at the end of the page.
+
+```md
+hideBackToTop: true
 ```
 
 ## 6 Other Parameters
