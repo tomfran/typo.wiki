@@ -1,3 +1,9 @@
+# Features
+
+[Home](https://github.com/tomfran/typo/wiki) | [Setup](https://github.com/tomfran/typo/wiki/Setup)
+
+---
+
 **Table of contents**
 
 - [1 Homepage](#1-homepage)
