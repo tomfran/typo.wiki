@@ -12,20 +12,22 @@
 - [3 Dark and Light Mode](#3-dark-and-light-mode)
   - [3.1 Choosing a Theme](#31-choosing-a-theme)
   - [3.2 Dark and Light Mode Images](#32-dark-and-light-mode-images)
-- [4 Collections](#4-collections)
-  - [4.1 Pagination](#41-pagination)
-  - [4.2 Date Format](#42-date-format)
-  - [4.3 Summary Toggle](#43-summary-toggle)
-- [5 Single Page Parameters](#5-single-page-parameters)
-  - [5.1 Table of Contents](#51-table-of-contents)
-  - [5.2 Sections Auto-numbering](#52-sections-auto-numbering)
-  - [5.3 Math Rendering](#53-math-rendering)
-  - [5.4 Tags](#54-tags)
-  - [5.5 Display Read Time](#55-display-read-time)
-  - [5.6 Hide Back to Top](#56-hide-back-to-top)
-- [6 Other Parameters](#6-other-parameters)
-  - [6.1 Breadcrumbs](#61-breadcrumbs)
-  - [6.2 Comments](#62-comments)
+- [4 Controlling Images](#4-controlling-images)
+  - [4.1 Adding new Image Tags](#41-adding-new-image-tags)
+- [5 Collections](#5-collections)
+  - [5.1 Pagination](#51-pagination)
+  - [5.2 Date Format](#52-date-format)
+  - [5.3 Summary Toggle](#53-summary-toggle)
+- [6 Single Page Parameters](#6-single-page-parameters)
+  - [6.1 Table of Contents](#61-table-of-contents)
+  - [6.2 Sections Auto-numbering](#62-sections-auto-numbering)
+  - [6.3 Math Rendering](#63-math-rendering)
+  - [6.4 Tags](#64-tags)
+  - [6.5 Display Read Time](#65-display-read-time)
+  - [6.6 Hide Back to Top](#66-hide-back-to-top)
+- [7 Other Parameters](#7-other-parameters)
+  - [7.1 Breadcrumbs](#71-breadcrumbs)
+  - [7.2 Comments](#72-comments)
 
 
 ## 1 Homepage
@@ -115,10 +117,38 @@ In the above example, the light image is a transparent background with dark line
 
 If you omit the `#dark` or `#light` tags an image is always shown.
 
-## 4 Collections
+## 4 Controlling Images
+
+Image parameters are controlled by tags. We have already seen one to control the theme, and there exist two to control sizing:
+- `#small`: the image takes 80% of the original scale.
+- `#full`: the image takes up all the available screen width.
+
+You can also specify a caption using the following form: 
+
+```
+![alt text](path.png#dark#small "Caption text")
+```
+
+I understand everyone could want a different scale for small images, you can override the default small class in your custom CSS:
+
+```css
+.img-small img {
+ scale: 80%;
+}
+```
+
+### 4.1 Adding new Image Tags
+
+All tags are assumed to be related to an image class, which applies styling for the figure environment.
+
+You can add a new one, provided you add a class named `img-<tag_name>`.
+
+Feel free to have a look at existing ones to have a grasp on how they work.
+
+## 5 Collections
 
 Here are some parameters regarding collections, those apply to both the home displayed one and to the dedicated folder pages.
-### 4.1 Pagination
+### 5.1 Pagination
 
 Specify the maximum number of posts per page.
 
@@ -127,7 +157,7 @@ Specify the maximum number of posts per page.
 paginationSize = 100
 ```
 
-### 4.2 Date Format
+### 5.2 Date Format
 
 The date format can be tweaked with a format string.
 
@@ -136,7 +166,7 @@ The date format can be tweaked with a format string.
 listDateFormat = '2 Jan 2006'
 ```
 
-### 4.3 Summary Toggle
+### 5.3 Summary Toggle
 
 Summaries can be turned on and off with this setting.
 
@@ -145,11 +175,11 @@ Summaries can be turned on and off with this setting.
 listSummaries = true
 ```
 
-## 5 Single Page Parameters
+## 6 Single Page Parameters
 
 The following parameters apply to single pages, they are meant to be inserted in the `.md` files introductions.
 
-### 5.1 Table of Contents
+### 6.1 Table of Contents
 
 Show a table of contents at the beginning of the post.
 
@@ -157,7 +187,7 @@ Show a table of contents at the beginning of the post.
 toc: true
 ```
 
-### 5.2 Sections Auto-numbering
+### 6.2 Sections Auto-numbering
 
 Auto-number headings.
 
@@ -166,7 +196,7 @@ autonumber: true
 ```
 
 Note that headings should start from level two.
-### 5.3 Math Rendering
+### 6.3 Math Rendering
 
 Enable math rendering.
 
@@ -174,7 +204,7 @@ Enable math rendering.
 math: true
 ```
 
-### 5.4 Tags
+### 6.4 Tags
 
 Create tags associated with the post and decide to show them.
 
@@ -183,7 +213,7 @@ tags: ["database", "java"]
 showTags: false
 ```
 
-### 5.5 Display Read Time
+### 6.5 Display Read Time
 
 Choose to display reading time.
 
@@ -191,7 +221,7 @@ Choose to display reading time.
 readTime: true
 ```
 
-### 5.6 Hide Back to Top
+### 6.6 Hide Back to Top
 
 Choose to display back to top at the end of the page.
 
@@ -199,11 +229,11 @@ Choose to display back to top at the end of the page.
 hideBackToTop: true
 ```
 
-## 6 Other Parameters
+## 7 Other Parameters
 
 Miscellaneous settings.
 
-### 6.1 Breadcrumbs
+### 7.1 Breadcrumbs
 
 Show breadcrumbs on pages.
 
@@ -212,7 +242,7 @@ Show breadcrumbs on pages.
 breadcrumbs = true
 ```
 
-### 6.2 Comments
+### 7.2 Comments
 
 Enable comments on your posts using [Giscus](https://giscus.app/).
 
