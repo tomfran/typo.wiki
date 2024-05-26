@@ -25,9 +25,11 @@
   - [6.4 Tags](#64-tags)
   - [6.5 Display Read Time](#65-display-read-time)
   - [6.6 Hide Back to Top](#66-hide-back-to-top)
+  - [6.7 Meta Description](#67-meta-description)
 - [7 Other Parameters](#7-other-parameters)
-  - [7.1 Breadcrumbs](#71-breadcrumbs)
-  - [7.2 Comments](#72-comments)
+  - [7.1 Home Meta Description](#71-home-meta-description)
+  - [7.2 Breadcrumbs](#72-breadcrumbs)
+  - [7.3 Comments](#73-comments)
 
 
 ## 1 Homepage
@@ -196,6 +198,7 @@ autonumber: true
 ```
 
 Note that headings should start from level two.
+
 ### 6.3 Math Rendering
 
 Enable math rendering.
@@ -229,11 +232,28 @@ Choose to display back to top at the end of the page.
 hideBackToTop: true
 ```
 
+### 6.7 Meta Description
+
+You can speficy the post meta description as follows: 
+
+```md
+description: "Your Description"
+```
+
 ## 7 Other Parameters
 
 Miscellaneous settings.
 
-### 7.1 Breadcrumbs
+### 7.1 Home Meta Description
+
+You can specify the homepage meta description with the following paramer:
+
+```toml
+[params]
+description = "Your description"
+```
+
+### 7.2 Breadcrumbs
 
 Show breadcrumbs on pages.
 
@@ -242,7 +262,7 @@ Show breadcrumbs on pages.
 breadcrumbs = true
 ```
 
-### 7.2 Comments
+### 7.3 Comments
 
 Enable comments on your posts using [Giscus](https://giscus.app/).
 

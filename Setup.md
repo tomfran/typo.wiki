@@ -71,6 +71,9 @@ tag = 'tags'
 googleAnalytics = "G-xxxxxxxxx"
 
 [params]
+# Meta description
+description = "A Tech Blog"
+
 # Appearance settings
 theme = 'auto'
 
@@ -144,6 +147,7 @@ Sample post config.
 title: "Log-Structured Merge Tree"
 date: "2023-11-12"
 summary: "An LSM Tree overview and Java implementation."
+description: "An LSM Tree overview and Java implementation."
 toc: true
 readTime: true
 autonumber: true
