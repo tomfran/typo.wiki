@@ -9,9 +9,11 @@
   - [1.2 Social Icons](#12-social-icons)
   - [1.3 Display a Collection](#13-display-a-collection)
 - [2 Header](#2-header)
-- [3 Dark and Light Mode](#3-dark-and-light-mode)
+- [3 Appearance](#3-appearance)
   - [3.1 Choosing a Theme](#31-choosing-a-theme)
-  - [3.2 Dark and Light Mode Images](#32-dark-and-light-mode-images)
+  - [3.2 Choosing a Color Palette](#32-choosing-a-color-palette)
+  - [3.3 Adding a Custom Color Palette](#33-adding-a-custom-color-palette)
+  - [3.4 Dark and Light Mode Images](#34-dark-and-light-mode-images)
 - [4 Controlling Images](#4-controlling-images)
   - [4.1 Adding new Image Tags](#41-adding-new-image-tags)
 - [5 Collections](#5-collections)
@@ -93,7 +95,7 @@ name = "posts"
 url = "/posts"
 ```
 
-## 3 Dark and Light Mode
+## 3 Appearance
 
 Typo has a built-in dark and light mode, you can decide the default one and control images on both modes.
 
@@ -106,7 +108,35 @@ By default the mode in use is auto, if you want, you can hard-code a color schem
 theme = 'auto | light | dark'
 ```
 
-### 3.2 Dark and Light Mode Images
+### 3.2 Choosing a Color Palette
+
+Typo has the possibility to specify the color palette to use in the theme. The default one is black and white, 
+but they can easily be added. 
+
+The color palettes are stored under `assets/css/colors/*` and the one in use can be specified with the following 
+patameter: 
+
+```toml
+[params]
+colorPalette = 'default | catpuccin'
+```
+
+Note that omitting the parameter implies using the default palette.
+
+This is the complete list of palettes available: 
+- default: black and white with grey secondary colors.
+- [catpuccin](https://github.com/catppuccin/catppuccin): soothing pastel theme for the high-spirited!
+
+More are to come. 
+
+### 3.3 Adding a Custom Color Palette
+
+You can add a custom color palette by creating a new file under `assets/css/colors/*` named after your wanted palette name. 
+Use another one as base and define the required parameters.
+
+You can then use your new palette, by using its file name in the `colorPalette` site param.
+
+### 3.4 Dark and Light Mode Images
 
 Sometimes images don't look good in both light and dark mode. You can annotate the import path with a special tag to ensure an image is only shown on a specific color scheme.
 
