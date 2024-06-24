@@ -27,7 +27,8 @@
   - [6.4 Tags](#64-tags)
   - [6.5 Display Read Time](#65-display-read-time)
   - [6.6 Hide Back to Top](#66-hide-back-to-top)
-  - [6.7 Meta Description](#67-meta-description)
+  - [6.7 Hide Pagination Controls](#67-hide-pagination-controls)
+  - [6.8 Meta Description](#68-meta-description)
 - [7 Other Parameters](#7-other-parameters)
   - [7.1 Home Meta Description](#71-home-meta-description)
   - [7.2 Breadcrumbs](#72-breadcrumbs)
@@ -262,7 +263,15 @@ Choose to display back to top at the end of the page.
 hideBackToTop: true
 ```
 
-### 6.7 Meta Description
+### 6.7 Hide Pagination Controls
+
+Choose to display pagination controls at the end of the page.
+
+```md
+hidePagination: true
+```
+
+### 6.8 Meta Description
 
 You can speficy the post meta description as follows: 
 
