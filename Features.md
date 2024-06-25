@@ -33,6 +33,7 @@
   - [7.1 Home Meta Description](#71-home-meta-description)
   - [7.2 Breadcrumbs](#72-breadcrumbs)
   - [7.3 Comments](#73-comments)
+- [8 Custom CSS](#8-custom-css)
 
 
 ## 1 Homepage
@@ -317,3 +318,15 @@ theme = "preferred_color_scheme"
 ```
 
 Tip: use `preferred_color_scheme` theme to have a consistent dark and light appearance.
+
+## 8 Custom CSS
+
+The theme supports custom css, you can override anything you want by redefining classes in the `assets/custom.css` file.
+
+For instance, changing the main widht can be done as follows: 
+
+```css
+:root {
+    --main-width: 1024px; /* overrides default of 780px */
+}
+```
