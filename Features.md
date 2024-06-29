@@ -33,6 +33,7 @@
   - [7.1 Home Meta Description](#71-home-meta-description)
   - [7.2 Breadcrumbs](#72-breadcrumbs)
   - [7.3 Comments](#73-comments)
+  - [7.4 Favicons](#74-favicons)
 - [8 Custom CSS](#8-custom-css)
 
 
@@ -320,6 +321,12 @@ theme = "preferred_color_scheme"
 ```
 
 Tip: use `preferred_color_scheme` theme to have a consistent dark and light appearance.
+
+### 7.4 Favicons
+
+To override the default favicon you need to add yours to the `/static` directory of your hugo project (don't add them to the static dir of the theme itself).
+
+You can easily generate favicons using [this website](https://realfavicongenerator.net/) starting from your image.
 
 ## 8 Custom CSS
 
