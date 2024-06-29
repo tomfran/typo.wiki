@@ -340,3 +340,7 @@ For instance, changing the main widht can be done as follows:
     --main-width: 1024px; /* overrides default of 780px */
 }
 ```
+
+Note that backward incompatible changes in the CSS will likely not happen, but there might be cases in the future where 
+backward compatibility is not possible. If you are overriding a huge amount of CSS I suggest you forking the project instead of 
+defining it here.
