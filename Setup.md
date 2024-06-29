@@ -77,6 +77,7 @@ description = "A Tech Blog"
 # Appearance settings
 theme = 'auto'
 colorPalette = 'default'
+hideHeader = false
 
 # Intro on main page, content is markdown
 homeIntroTitle = 'Hi!'

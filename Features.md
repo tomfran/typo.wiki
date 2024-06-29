@@ -13,9 +13,11 @@
   - [3.1 Choosing a Theme](#31-choosing-a-theme)
   - [3.2 Choosing a Color Palette](#32-choosing-a-color-palette)
   - [3.3 Adding a Custom Color Palette](#33-adding-a-custom-color-palette)
-  - [3.4 Dark and Light Mode Images](#34-dark-and-light-mode-images)
+  - [3.4 Hide Header Mode](#34-hide-header-mode)
 - [4 Controlling Images](#4-controlling-images)
-  - [4.1 Adding new Image Tags](#41-adding-new-image-tags)
+  - [4.1 Dark and Light Mode Images](#41-dark-and-light-mode-images)
+  - [4.2 Images Sizing](#42-images-sizing)
+  - [4.3 Adding new Image Tags](#43-adding-new-image-tags)
 - [5 Collections](#5-collections)
   - [5.1 Pagination](#51-pagination)
   - [5.2 Date Format](#52-date-format)
@@ -121,14 +123,16 @@ patameter:
 
 ```toml
 [params]
-colorPalette = 'default | catpuccin'
+colorPalette = 'default'
 ```
 
 Note that omitting the parameter implies using the default palette.
 
 This is the complete list of palettes available: 
-- default: black and white with grey secondary colors.
-- [catpuccin](https://github.com/catppuccin/catppuccin): soothing pastel theme for the high-spirited!
+- default;
+- catpuccin;
+- gruvebox;
+- eink.
 
 More are to come. 
 
@@ -139,7 +143,20 @@ Use another one as base and define the required parameters.
 
 You can then use your new palette, by using its file name in the `colorPalette` site param.
 
-### 3.4 Dark and Light Mode Images
+### 3.4 Hide Header Mode
+
+You can choose to hide the header on every page apart from the homepage with this parameter.
+
+```toml
+[params]
+hideHeader = true
+```
+
+I strongly reccoment enabling [breadcrumbs](#72-breadcrumbs) if you do so.
+
+## 4 Controlling Images
+
+### 4.1 Dark and Light Mode Images
 
 Sometimes images don't look good in both light and dark mode. You can annotate the import path with a special tag to ensure an image is only shown on a specific color scheme.
 
@@ -152,9 +169,9 @@ In the above example, the light image is a transparent background with dark line
 
 If you omit the `#dark` or `#light` tags an image is always shown.
 
-## 4 Controlling Images
+### 4.2 Images Sizing
 
-Image parameters are controlled by tags. We have already seen one to control the theme, and there exist two to control sizing:
+There exist two tags to control sizing:
 - `#small`: the image takes 80% of the original scale.
 - `#full`: the image takes up all the available screen width.
 
@@ -174,7 +191,7 @@ I understand everyone could want a different scale for small images, you can ove
 
 [Here](https://tomfran.github.io/posts/hugo-images/) you can find a blog post showing different tags combinations.
 
-### 4.1 Adding new Image Tags
+### 4.3 Adding new Image Tags
 
 All tags are assumed to be related to an image class, which applies styling for the figure environment.
 
