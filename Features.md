@@ -327,6 +327,7 @@ Tip: use `preferred_color_scheme` theme to have a consistent dark and light appe
 To override the default favicon you need to add yours to the `/static` directory of your hugo project (don't add them to the static dir of the theme itself).
 
 You can easily generate favicons using [this website](https://realfavicongenerator.net/) starting from your image.
+[Here](https://github.com/tomfran/blog/tree/main/static) you can see an example of icons overriding default ones.
 
 ## 8 Custom CSS
 
