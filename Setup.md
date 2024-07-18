@@ -62,7 +62,7 @@ Here is a sample `hugo.toml` config to get started with the theme.
 baseURL = 'https://example.org/'
 languageCode = 'en-us'
 title = 'My website'
-theme = 'Typo'
+theme = 'typo'
 
 [taxonomies]
 tag = 'tags'
