@@ -35,7 +35,8 @@
   - [7.1 Home Meta Description](#71-home-meta-description)
   - [7.2 Breadcrumbs](#72-breadcrumbs)
   - [7.3 Comments](#73-comments)
-  - [7.4 Favicons](#74-favicons)
+  - [7.4 Umami](#74-umami)
+  - [7.5 Favicons](#75-favicons)
 - [8 Custom CSS](#8-custom-css)
 
 
@@ -98,6 +99,15 @@ url = "/"
 [[params.menu]]
 name = "posts"
 url = "/posts"
+```
+
+There exists an optional new tab parameter, to choose wether menu items are opened in a new tab or not. 
+
+```toml
+[[params.menu]]
+name = "posts"
+url = "/posts"
+newTab = true
 ```
 
 ## 3 Appearance
@@ -339,7 +349,19 @@ theme = "preferred_color_scheme"
 
 Tip: use `preferred_color_scheme` theme to have a consistent dark and light appearance.
 
-### 7.4 Favicons
+### 7.4 Umami
+
+You can include [Umami](https://umami.is/) in your website as follows: 
+
+```toml
+[params.umami]
+enable = true
+websiteId = "unique-website-id"
+jsLocation = "http://example.org/umami.js"
+```
+
+
+### 7.5 Favicons
 
 To override the default favicon you need to add yours to the `/static` directory of your hugo project (don't add them to the static dir of the theme itself).
 
