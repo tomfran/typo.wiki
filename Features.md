@@ -363,7 +363,22 @@ jsLocation = "http://example.org/umami.js"
 
 ### 7.5 Favicons
 
-To override the default favicon you need to add yours to the `/static` directory of your hugo project (don't add them to the static dir of the theme itself).
+The following favicons are included in the head of the website: 
+- `favicon.ico`
+- `favicon-16x16.png`
+- `favicon-32x32.png`
+- `android-chrome-192x192.png`
+- `apple-touch-icon.png`
+
+You must override the existing one in your static folder. 
+
+You can also specify a subdirectory of /static if you prefer 
+using the following param: 
+
+```toml
+[params]
+faviconPath = 'your-path'
+```
 
 You can easily generate favicons using [this website](https://realfavicongenerator.net/) starting from your image.
 [Here](https://github.com/tomfran/blog/tree/main/static) you can see an example of icons overriding default ones.
