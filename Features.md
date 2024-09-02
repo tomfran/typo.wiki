@@ -31,6 +31,7 @@
   - [6.6 Hide Back to Top](#66-hide-back-to-top)
   - [6.7 Hide Pagination Controls](#67-hide-pagination-controls)
   - [6.8 Meta Description](#68-meta-description)
+  - [6.9 Date Format](#69-date-format)
 - [7 Other Parameters](#7-other-parameters)
   - [7.1 Home Meta Description](#71-home-meta-description)
   - [7.2 Breadcrumbs](#72-breadcrumbs)
@@ -241,7 +242,7 @@ listSummaries = true
 
 ## 6 Single Page Parameters
 
-The following parameters apply to single pages, they are meant to be inserted in the `.md` files introductions.
+The following parameters apply to single pages, they are meant to be inserted in the `.md` files introductions, apart from the date format.
 
 ### 6.1 Table of Contents
 
@@ -308,6 +309,15 @@ You can speficy the post meta description as follows:
 
 ```md
 description: "Your Description"
+```
+
+### 6.9 Date Format
+
+You can decide the date format to apply to single posts by setting the following param in the toml file: 
+
+```toml
+[params]
+singleDateFormat = '2 January 2006'
 ```
 
 ## 7 Other Parameters
