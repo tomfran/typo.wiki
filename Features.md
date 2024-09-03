@@ -14,6 +14,7 @@
   - [3.2 Choosing a Color Palette](#32-choosing-a-color-palette)
   - [3.3 Adding a Custom Color Palette](#33-adding-a-custom-color-palette)
   - [3.4 Hide Header Mode](#34-hide-header-mode)
+  - [3.5 Note on Syntax Highlighting](#35-note-on-syntax-highlighting)
 - [4 Controlling Images](#4-controlling-images)
   - [4.1 Dark and Light Mode Images](#41-dark-and-light-mode-images)
   - [4.2 Images Sizing](#42-images-sizing)
@@ -164,6 +165,17 @@ hideHeader = true
 ```
 
 I strongly reccoment enabling [breadcrumbs](#72-breadcrumbs) if you do so.
+
+### 3.5 Note on Syntax Highlighting
+
+Some color schemes seems to be broken using this theme, for instance, the default one, Monokai, is not well displayed, as pointed out in [this issue](https://github.com/tomfran/typo/issues/17).
+I suggest to try [color schemes](https://xyproto.github.io/splash/docs/all.html) and see what can work for you.
+
+```toml
+[markup]
+[markup.highlight]
+style = 'algol'
+```
 
 ## 4 Controlling Images
 
