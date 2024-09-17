@@ -15,6 +15,7 @@
   - [3.3 Adding a Custom Color Palette](#33-adding-a-custom-color-palette)
   - [3.4 Hide Header Mode](#34-hide-header-mode)
   - [3.5 Note on Syntax Highlighting](#35-note-on-syntax-highlighting)
+  - [3.6 Footer Customization](#36-footer-customization)
 - [4 Controlling Images](#4-controlling-images)
   - [4.1 Dark and Light Mode Images](#41-dark-and-light-mode-images)
   - [4.2 Images Sizing](#42-images-sizing)
@@ -176,6 +177,18 @@ I suggest to try [color schemes](https://xyproto.github.io/splash/docs/all.html)
 [markup.highlight]
 style = 'algol'
 ```
+
+### 3.6 Footer Customization
+
+One can decide to hide the footer completely or to change it's content by specifiying the following parameters.
+Note that if you don't include the following parameters (or leave footerContent empty) the default footer is shown.
+
+```toml
+[params]
+showFooter = true
+footerContent = "Your **custom** md `footer`"
+```
+
 
 ## 4 Controlling Images
 
