@@ -41,6 +41,7 @@
   - [7.4 Umami](#74-umami)
   - [7.5 Favicons](#75-favicons)
 - [8 Custom CSS](#8-custom-css)
+- [9 Misc](#9-misc)
 
 
 ## 1 Homepage
@@ -433,3 +434,7 @@ For instance, changing the main widht can be done as follows:
 Note that backward incompatible changes in the CSS will likely not happen, but there might be cases in the future where 
 backward compatibility is not possible. If you are overriding a huge amount of CSS I suggest you forking the project instead of 
 defining it here.
+
+## 9 Misc
+
+Mermaid diagrams are supported by theme, just follow [this reference](https://gohugo.io/content-management/diagrams/#mermaid-diagrams) to use them.
