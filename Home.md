@@ -1,6 +1,5 @@
 # Typo Wiki
 
-Welcome to the typo theme wiki, here you'll find a complete overview of all the theme features and configuration parameters.
+The wiki has now been moved to a dedicated Hugo website: 
 
-- [Setup](https://github.com/tomfran/typo/wiki/Setup)
-- [Features](https://github.com/tomfran/typo/wiki/Features)
+https://tomfran.github.io/typo-wiki
